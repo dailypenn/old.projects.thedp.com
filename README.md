@@ -4,6 +4,8 @@
 
 Save each project in its own folder with an `index.html` file to show up at `https://projects.thedp.com/folder-name`. We standardized this by year and month, so make sure that you're creating pages in the correct folders for when they'll be published. (For example, the Year in Review should go in `[year]/12/year-in-review`).
 
+Run `python3 -m http.server` at the root of this repo to spin up a server at http://localhost:8000 with the site.
+
 ## Development Checklist
 This must all be done before your page can be considered complete! Check with the Director of Web Development if you have any questions about these steps or if you need any help completing them.
 

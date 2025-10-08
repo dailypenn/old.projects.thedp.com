@@ -7,7 +7,7 @@
       "date": "December 2019",
       "description": "2019 at Penn was a year to remember. This year saw Penn take center stage in national news, when former Penn men’s basketball coach Jerome Allen was ensnared in the college admissions scandal and when two former Penn professors launched their presidential campaigns. On campus, students challenged the administration on multiple fronts. Fossil Free Penn demanded climate action at a Board of Trustees meeting, students protested Penn Law professor Amy Wax’s controversial comments, and a petition postponed the renaming of Penn Law. Take a look back at this year’s most defining moments with The Daily Pennsylvanian’s Year in Review.",
       "sponsored": false,
-      "link": "https://projects.thedp.com/2019/12/year-in-review/",
+      "link": "2019/12/year-in-review/",
       "image": "https://s3.amazonaws.com/snwceomedia/dpn/c9f5bdfc-5a9d-450e-9a90-4e8ad3b04186.sized-1000x1000.jpg",
       "alt": "2019 Year in Review"
     },
@@ -18,7 +18,7 @@
       "date": "November 2019",
       "description": "Basketball season is finally here. With Ivy previews, projected starters, player features, and coach profiles, the 2019 Basketball Preview has everything fans need to know about Penn men’s and women’s basketball for the upcoming season.",
       "sponsored": false,
-      "link": "https://projects.thedp.com/2019/11/basketball-preview",
+      "link": "2019/11/basketball-preview",
       "image": "https://snworksceo.imgix.net/dpn/afecbda9-5424-4ab6-8d5d-3cf7ff75db55.sized-1000x1000.png?",
       "alt": "Basketball Preview | DP Sports"
     },
@@ -29,7 +29,7 @@
       "date": "October 2019",
       "description": "Your guide to living at Penn.",
       "sponsored": false,
-      "link": "https://projects.thedp.com/2019/10/housing-guide",
+      "link": "2019/10/housing-guide",
       "image": "https://s3.amazonaws.com/snwceomedia/dpn/db1557f6-0d25-470e-95f0-8d9482c08691.original.svg",
       "alt": "Housing Guide 2019"
     }
@@ -42,7 +42,7 @@
       "date": "September 2019",
       "description": "Penn football opens the season at Delaware on Saturday. Take a look at our 2019 Football Preview, where we preview the season to come and highlight the key players, positional groups, and coaches to watch.",
       "sponsored": false,
-      "link": "https://projects.thedp.com/2019/09/football-preview",
+      "link": "2019/09/football-preview",
       "image": "https://snworksceo.imgix.net/dpn/416b287f-afbe-4961-916a-70ec2450387f.sized-1000x1000.png?",
       "alt": "End of the Year Awards | DP Sports"
     },
@@ -53,7 +53,7 @@
       "date": "May 2019",
       "description": "2018-19 has been yet another strong year for Penn Athletics. Four teams won conference championships — with even more possible before the end of the spring. Individuals from track, lacrosse, squash, and more dominated on the national stage. Decades-long title droughts have been broken; equally lengthy individual records have fallen. Here’s DP Sports’ breakdown of the best of the best in all aspects of Penn sports.",
       "sponsored": false,
-      "link": "https://projects.thedp.com/2019/04/sports-awards",
+      "link": "2019/04/sports-awards",
       "image": "https://snworksceo.imgix.net/dpn/a329e177-2fdb-44af-a8fc-3d1a42de9526.sized-1000x1000.png",
       "alt": "End of the Year Awards | DP Sports"
     },
@@ -64,7 +64,7 @@
       "date": "March 2019",
       "description": "Vote for your favorite student groups in the 2019 Penn Bracket!",
       "sponsored": false,
-      "link": "https://projects.thedp.com/2019/03/penn-bracket",
+      "link": "2019/03/penn-bracket",
       "image": "https://s3.amazonaws.com/snwceomedia/dpn/96a87558-f06f-439e-befd-9e7c086a9e3b.sized-1000x1000.png",
       "alt": "Penn Bracket 2019"
     },
@@ -75,7 +75,7 @@
       "date": "February 2019",
       "description": "With just two weekends left in the Ivy League basketball seasons, seeding for the Ivy Tournaments are still up for grabs. Each game carries importance in deciding which teams will lock up a trip to Yale. Predict which team will win each game and this tool will tell you what four teams will be playing for NCAA Tournament berths.",
       "sponsored": false,
-      "link": "https://projects.thedp.com/2019/02/basketball-predictions/",
+      "link": "2019/02/basketball-predictions/",
       "image": "https://snworksceo.imgix.net/dpn/5a552a54-5fca-4d67-9a30-2e918d47c023.sized-1000x1000.png",
       "alt": "Who will make it to the Ivy League Basketball Tournaments?"
     },
@@ -86,21 +86,21 @@
       "date": "December 2018",
       "description": "2018 at Penn was a year to remember. It was the year of shocking upsets, of significant change to our campus infrastructure and plenty of political excitement. From the Eagles Superbowl win to the vandalization of Wynn Commons and the dramatic announcements on Huntsman Hall and sophomore housing, take a look back on the year's most memorable moments with The Daily Pennsylvanian's Year in Review.",
       "sponsored": false,
-      "link": "https://projects.thedp.com/2018/12/year-in-review/",
+      "link": "2018/12/year-in-review/",
       "image": "https://snworksceo.imgix.net/dpn/2a396a4a-c282-4fda-a940-bf98afa70c5e.sized-1000x1000.png",
       "alt": "year in review 2018"
     },
     {
-        "title": "Basketball Preview 2018",
-        "author": "Web Dev: Jamie Tomlinson, Daniel Salib, Eric Zhang, Liam Morrissy",
-        "section": "Sports",
-        "date": "November 2018",
-        "description": "With schedule highlights, projected starters, player features, and coach profiles, the basketball supplement has everything fans need to know about Penn men’s and women’s basketball for the upcoming 2018-2019 season.",
-        "sponsored": false,
-        "link": "https://projects.thedp.com/2018/11/basketball-preview/",
-        "image": "https://snworksceo.imgix.net/dpn/db3bbb49-9e59-4a7b-a85d-41aaacbf0b96.sized-1000x1000.png",
-        "alt": "basketball preview 2018"
-      },
+      "title": "Basketball Preview 2018",
+      "author": "Web Dev: Jamie Tomlinson, Daniel Salib, Eric Zhang, Liam Morrissy",
+      "section": "Sports",
+      "date": "November 2018",
+      "description": "With schedule highlights, projected starters, player features, and coach profiles, the basketball supplement has everything fans need to know about Penn men’s and women’s basketball for the upcoming 2018-2019 season.",
+      "sponsored": false,
+      "link": "2018/11/basketball-preview/",
+      "image": "https://snworksceo.imgix.net/dpn/db3bbb49-9e59-4a7b-a85d-41aaacbf0b96.sized-1000x1000.png",
+      "alt": "basketball preview 2018"
+    },
     {
       "title": "Housing Guide 2018",
       "author": "Web Dev: Jamie Tomlinson, Alex Graves, Daniel Salib, Ian Ong",
@@ -108,7 +108,7 @@
       "date": "October 2018",
       "description": "It's that time of the year again. Whether you're a freshman thinking about moving off campus for the first time or a senior interested to learn how Penn's college house system will evolve after you leave, the 2018 Housing Guide is a resource designed for you.",
       "sponsored": false,
-      "link": "https://projects.thedp.com/2018/10/housing-guide/",
+      "link": "2018/10/housing-guide/",
       "image": "https://snworksceo.imgix.net/dpn/2dc2809e-a35d-4d75-9855-89f4ad076d62.sized-1000x1000.png",
       "alt": "housing guide 2018"
     },
@@ -119,7 +119,7 @@
       "date": "September 2018",
       "description": "Football season is back! Take a look at The Daily Pennsylvanian's Football Preview, where we go in-depth on the most important players, questions, and themes surrounding Penn football this season.",
       "sponsored": false,
-      "link": "https://projects.thedp.com/2018/09/football-preview/",
+      "link": "2018/09/football-preview/",
       "image": "https://snworksceo.imgix.net/dpn/e0d71a87-5576-4cff-8829-08a2b62235b2.sized-1000x1000.png",
       "alt": "football preview 2018"
     },
@@ -130,7 +130,7 @@
       "date": "April 2018",
       "description": "It's been yet another strong year for Penn Athletics to date. The school has brought in three team league championships &mdash; with at least one more likely coming from women's lacrosse. Individuals from football, women's squash, swimming and more have dominated on the national stage. Decades-long title droughts have been broken; equally lengthy individual records have fallen. But here's DP Sports' breakdown of the best of the best in all facets of Penn sports.",
       "sponsored": false,
-      "link": "https://projects.thedp.com/2018/04/sports-awards/",
+      "link": "2018/04/sports-awards/",
       "image": "https://snworksceo.imgix.net/dpn/f85e6d07-e779-4f95-a73e-3adb1afa76d8.sized-1000x1000.png",
       "alt": "penn athletics awards 2018"
     },
@@ -141,7 +141,7 @@
       "date": "March 2018",
       "description": "Penn men's basketball is competing in the NCAA Tournament for the first time in 11 years. Follow along with our coverage of the team's journey to Wichita.",
       "sponsored": false,
-      "link": "https://projects.thedp.com/2018/03/march-madness/",
+      "link": "2018/03/march-madness/",
       "image": "https://snworksceo.imgix.net/dpn/f3888a25-bcb4-4679-9b17-037b7984053c.sized-1000x1000.png",
       "alt": "march madness 2018"
     },
@@ -152,7 +152,7 @@
       "date": "March 2018",
       "description": "Students can vote on their favorite Penn student groups in the DP's take on March Madness.",
       "sponsored": false,
-      "link": "https://projects.thedp.com/2018/03/penn-bracket/",
+      "link": "2018/03/penn-bracket/",
       "image": "https://snworksceo.imgix.net/dpn/1d409ca6-7157-406c-ad9a-8e5708ced700.sized-1000x1000.png",
       "alt": "penn bracket 2018"
     },
@@ -163,7 +163,7 @@
       "date": "February 2018",
       "description": "With just two weekends left in the Ivy League basketball season, seeding for the Ivy Tournament is still up for grabs. Each game carries importance in deciding which teams will lock up a spot. Predict which team will win each game and this tool will tell you what four teams will be playing for an NCAA Tournament berth.",
       "sponsored": false,
-      "link": "https://projects.thedp.com/2018/02/basketball-predictions/",
+      "link": "2018/02/basketball-predictions/",
       "image": "https://snworksceo.imgix.net/dpn/e16545d9-3c0b-41ed-b8e9-69bedbf609cd.sized-1000x1000.png",
       "alt": "basketball predictions"
     },
@@ -174,7 +174,7 @@
       "date": "February 2018",
       "description": "Complete coverage of how the Eagles vs. Patriots at Super Bowl LII affects Penn from The Daily Pennsylvanian, 34th Street Magazine, and Under the Button.",
       "sponsored": false,
-      "link": "https://projects.thedp.com/2018/02/super-bowl/",
+      "link": "2018/02/super-bowl/",
       "image": "https://snworksceo.imgix.net/dpn/48b36eb9-af7f-4925-b7ef-242e6e9afb9f.sized-1000x1000.png",
       "alt": "super bowl lii"
     },
@@ -185,7 +185,7 @@
       "date": "December 2017",
       "description": "The Daily Pennsylvanian's review of the most important stories of 2017.",
       "sponsored": false,
-      "link": "https://projects.thedp.com/2017/12/year-in-review/",
+      "link": "2017/12/year-in-review/",
       "image": "https://snworksceo.imgix.net/dpn/2f6feaa5-2769-4617-8891-6ab35e732a02.sized-1000x1000.jpg",
       "alt": "story of 2017"
     },
@@ -196,7 +196,7 @@
       "date": "November 2017",
       "description": "Enjoy an in-depth analysis of the biggest games, stars, and questions heading into Penn basketball's 2017-18 season with the Daily Pennsylvanian's Basketball Preview!",
       "sponsored": false,
-      "link": "https://projects.thedp.com/2017/11/basketball-preview/",
+      "link": "2017/11/basketball-preview/",
       "image": "https://snworksceo.imgix.net/dpn/2dcde16f-3ab1-4491-a1da-0e89d9d1b23e.sized-1000x1000.jpg",
       "alt": "basketball preview 2017"
     },
@@ -207,7 +207,7 @@
       "date": "October 2017",
       "description": "Mental health is an intensely personal topic, shaped inexorably by the circumstances, preferences and lifestyle of an individual person. A conversation about mental health can take a variety of forms. What it cannot tolerate is silence.",
       "sponsored": false,
-      "link": "https://projects.thedp.com/2017/10/mental-health/",
+      "link": "2017/10/mental-health/",
       "image": "https://snworksceo.imgix.net/dpn/0c1ec93d-5b23-4573-b9d7-7e1691a3b8fe.sized-1000x1000.png",
       "alt": "mental health"
     },
@@ -218,7 +218,7 @@
       "date": "October 2017",
       "description": "The Daily Pennsylvanian brings you everything you need to know about housing at Penn, from how luxury housing has changed to the $200 million project to renovate Hill and build NCH.",
       "sponsored": false,
-      "link": "https://projects.thedp.com/2017/10/housing-guide/",
+      "link": "2017/10/housing-guide/",
       "image": "https://snworksceo.imgix.net/dpn/38881fe2-a22d-45d3-ae06-471456df1996.sized-1000x1000.png",
       "alt": "housing guide 2017"
     },
@@ -229,7 +229,7 @@
       "date": "September 2017",
       "description": "Over the course of three weeks, The Daily Pennsylvanian analyzed various aspects of mental health across the University: from the resources offered at Counseling and Psychological Services to the way administrators choose to communicate these student deaths.",
       "sponsored": false,
-      "link": "https://projects.thedp.com/2017/09/mental-health/",
+      "link": "2017/09/mental-health/",
       "image": "https://snworksceo.imgix.net/dpn/cd64b61d-fe37-4b90-9b05-2428ca9dd004.sized-1000x1000.jpg",
       "alt": "student death"
     },
@@ -240,7 +240,7 @@
       "date": "April 2017",
       "description": "With students running around in suits to Huntsman Hall, coffee chats across campus and Career Service emails populated with prestigious company names, hunting for a job is a daily part of life at Penn. Over the course of a few months, the Enterprise team at The Daily Pennsylvanian has looked into the many aspects of the job search on campus. From students working in lucrative industries to those who return to Locust Walk to continue their work at Penn, here are their stories.",
       "sponsored": false,
-      "link": "https://projects.thedp.com/2017/04/jobs-after-graduation/",
+      "link": "2017/04/jobs-after-graduation/",
       "image": "https://s3.amazonaws.com/media.dpn/59135_thejobsearchf.png",
       "alt": "the job search"
     },
@@ -251,7 +251,7 @@
       "date": "April 2017",
       "description": "The year has seen some incredible moments for the University — but which ones were best? Here are our year-end awards for the best athletes, coaches, upsets and more.",
       "sponsored": false,
-      "link": "https://projects.thedp.com/2017/04/sports-end-of-year-awards/",
+      "link": "2017/04/sports-end-of-year-awards/",
       "image": "https://s3.amazonaws.com/media.dpn/59124_sportsawardsf.jpg",
       "alt": "penn athletics awards 2017"
     },
@@ -262,7 +262,7 @@
       "date": "April 2017",
       "description": "Yes, it's that time of year again: when the people of Penn dutifully cast their votes for the best eateries, shops and (yes) book stores on and around campus. See what you all voted to win our 20 Best of Penn categories.",
       "sponsored": false,
-      "link": "https://projects.thedp.com/2017/04/best-of-penn/",
+      "link": "2017/04/best-of-penn/",
       "image": "https://s3.amazonaws.com/media.dpn/58764_bestofpennogjpgf.jpeg",
       "alt": "best of penn 2017"
     },
@@ -273,7 +273,7 @@
       "date": "March 2017",
       "description": "Students can vote on their favorite Penn student groups in the DP's take on March Madness.",
       "sponsored": false,
-      "link": "https://projects.thedp.com/2017/03/penn-bracket/",
+      "link": "2017/03/penn-bracket/",
       "image": "https://s3.amazonaws.com/media.dpn/57761_pennbracketogjpgf.jpeg",
       "alt": "penn bracket 2017"
     },
@@ -284,7 +284,7 @@
       "date": "February 2017",
       "description": "A roundup of some of our best Valentine's Day content of 2017. Whether you're looking for a date-night show, some funny cards or just want to read the love notes, we've got you covered.",
       "sponsored": false,
-      "link": "https://projects.thedp.com/2017/02/valentines/",
+      "link": "2017/02/valentines/",
       "image": "https://s3.amazonaws.com/media.dpn/57158_lovenotesf.jpg",
       "alt": "valentine's day 2017"
     },
@@ -295,7 +295,7 @@
       "date": "January 2017",
       "description": "With data provided by Penn Student Registration & Financial Services (SRFS) and other resources, The Daily Pennsylvanian Online Graphics Department took a deeper look into financial aid at Penn. These comparisons, infographics and interactive maps provide a transparent look at how Penn’s policies compare with those of other Ivy League schools, how aid packages differ for students from across the country and around the world and how work study functions, to name a few.",
       "sponsored": false,
-      "link": "https://projects.thedp.com/2017/01/financial-aid/",
+      "link": "2017/01/financial-aid/",
       "image": "https://s3.amazonaws.com/media.dpn/56319_financialaidogf.png",
       "alt": "financial aid"
     },
@@ -306,7 +306,7 @@
       "date": "December 2016",
       "description": "Catch up on the events at Penn and in Philly that shaped 2016 in the DP's annual Year in Review.",
       "sponsored": false,
-      "link": "https://projects.thedp.com/2016/12/year-in-review/",
+      "link": "2016/12/year-in-review/",
       "image": "https://s3.amazonaws.com/media.dpn/55750_2016yir01f.png",
       "alt": "2016 in review"
     },
@@ -317,7 +317,7 @@
       "date": "December 2016",
       "description": "Use an interactive map to view and compare prices and locations of coffee shops on campus.",
       "sponsored": true,
-      "link": "https://projects.thedp.com/2016/11/coffee-on-campus/",
+      "link": "2016/11/coffee-on-campus/",
       "image": "https://s3.amazonaws.com/media.dpn/56237_coffeeoncampusimgf.png",
       "alt": "coffee break"
     },
@@ -328,7 +328,7 @@
       "date": "November 2016",
       "description": "A preview of the 2016 basketball season.",
       "sponsored": false,
-      "link": "https://projects.thedp.com/2016/11/basketball-preview/",
+      "link": "2016/11/basketball-preview/",
       "image": "https://s3.amazonaws.com/media.dpn/54828_ogimgbballsuppf.jpg",
       "alt": "basketball 2016"
     },
@@ -339,7 +339,7 @@
       "date": "November 2016",
       "description": "Your guide to the candidates, policies and logistics for Election Day on November 8.",
       "sponsored": false,
-      "link": "https://projects.thedp.com/2016/11/voters-guide/",
+      "link": "2016/11/voters-guide/",
       "image": "https://s3.amazonaws.com/media.dpn/54667_50916_supertuesdayff.jpg",
       "alt": "voting guide"
     },
@@ -350,7 +350,7 @@
       "date": "September 2016",
       "description": "Learn all about housing at Penn in the DP's 2016 Housing Guide!",
       "sponsored": false,
-      "link": "https://projects.thedp.com/2016/09/housing-guide/",
+      "link": "2016/09/housing-guide/",
       "image": "https://s3.amazonaws.com/media.dpn/53728_housingguidefbf.png",
       "alt": "housing guide 2016"
     },
@@ -361,7 +361,7 @@
       "date": "April 2016",
       "description": "The Daily Pennsylvanian presents this year's coverage of the Penn Relays.",
       "sponsored": false,
-      "link": "https://projects.thedp.com/2016/04/Penn-Relays/",
+      "link": "2016/04/Penn-Relays/",
       "image": "https://s3.amazonaws.com/media.dpn/52361_relayshorizontalf.jpg",
       "alt": "penn relays 2016"
     },
@@ -372,7 +372,7 @@
       "date": "April 2016",
       "description": "The Daily Pennsylvanian was able to gain access to all available Penn Course Review data, which contains an enormous number of student evaluations of their classes going back over a decade. Through data analysis, we've been able to address some of the most simple and complex questions students might wonder about their academics.",
       "sponsored": false,
-      "link": "https://projects.thedp.com/2016/04/PCR/",
+      "link": "2016/04/PCR/",
       "image": "https://s3.amazonaws.com/media.dpn/56239_screen_shot_20170122_at_33810_pmf.png",
       "alt": "penn course review"
     }
